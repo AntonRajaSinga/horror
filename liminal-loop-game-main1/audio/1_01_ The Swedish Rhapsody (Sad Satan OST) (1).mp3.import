@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://djgexnrxgl0mn"
+path="res://.godot/imported/1_01_ The Swedish Rhapsody (Sad Satan OST) (1).mp3-3769bc3e206134673f8d2e8a27832c3a.mp3str"
+
+[deps]
+
+source_file="res://audio/1_01_ The Swedish Rhapsody (Sad Satan OST) (1).mp3"
+dest_files=["res://.godot/imported/1_01_ The Swedish Rhapsody (Sad Satan OST) (1).mp3-3769bc3e206134673f8d2e8a27832c3a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

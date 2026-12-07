@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c0y8kg4ck7os3"
+path="res://.godot/imported/Sad Satan Main Theme.mp3-1ecb17565a1058df662042f54e2e7485.mp3str"
+
+[deps]
+
+source_file="res://audio/Sad Satan Main Theme.mp3"
+dest_files=["res://.godot/imported/Sad Satan Main Theme.mp3-1ecb17565a1058df662042f54e2e7485.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
